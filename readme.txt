@@ -34,7 +34,7 @@ avatar: https://www.pixiv.net/en/artworks/147666623
 │             │                                            │
 ├─────────────┼────────────────────────────────────────────┤
 │             │                                            │
-│  Tooling    │  Git, Docker, Caddy, SHH, Godbolt, IDA,    │
+│  Tooling    │  Git, Docker, Caddy, SSH, Godbolt, IDA,    │
 │             │  Ghidra, Binary Ninja                      │
 │             │                                            │
 └─────────────┴────────────────────────────────────────────┘
