@@ -25,7 +25,7 @@ avatar: https://www.pixiv.net/en/artworks/147666623
                                        
 ┌─────────────┬────────────────────────────────────────────┐
 │             │                                            │
-│  Languages  │  Rust, Zig, Go, C, C++, ASM,               │
+│  Languages  │  Rust, Zig, Go, C, C++, ASM, Verilog,      │
 │             │  Python, Javascript / Typescript           │
 │             │                                            │
 ├─────────────┼────────────────────────────────────────────┤
